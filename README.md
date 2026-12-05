@@ -22,7 +22,6 @@ I lead support teams, and I use AI to remove the repetitive work that slows cust
 | [**Job Discovery Assistant**](https://github.com/sperans-ns/job-discovery-assistant) | Job seekers miss good openings and lose time on manual searching | Telegram assistant that finds, filters and delivers vacancies, with private per-user data and a safe AI layer | Private service (code and docs) |
 | [**My Route**](https://github.com/sperans-ns/my-route-alerts) | Drivers find out about road closures too late | App that checks road advisories on a schedule and sends a phone notification before departure | [Case study](https://nadia-automates.ca/my-route) |
 | [**Canada Citizenship Study**](https://github.com/sperans-ns/citizenship-study) | New immigrants need an easy way to prepare for the citizenship test | Free practice website: read, practise, remember | [Try it](https://citizenship-test.n-sperantova.workers.dev) |
-| [**Price Compare**](https://github.com/sperans-ns/basket-nearby-price-compare) | Shoppers can't easily compare grocery prices across stores | Price comparison tool that collects published prices from 5 grocery chains | Prototype (code and tests) |
 | [**Nadia Automates**](https://github.com/sperans-ns/nadia-automates-site) | Small business owners feel stuck with technology | My small-business tech help website | [Live](https://nadia-automates.ca/) |
 
 ## Tools I work with
